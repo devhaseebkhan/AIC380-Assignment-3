@@ -1,0 +1,22 @@
+{
+    "project": "Genius Timetable Generator",
+    "experiment": "Course and Time-Slot Suitability Classification",
+    "created_at": "2026-12-13T17:12:28.547087",
+    "datasets": {
+        "lums-sum17": {
+            "rows": 12873,
+            "classes": 20,
+            "suitable": 11441,
+            "unsuitable": 1432
+        },
+        "wbg-fal10": {
+            "rows": 12568,
+            "classes": 150,
+            "suitable": 914,
+            "unsuitable": 11654
+        }
+    },
+    "combined_rows": 25441,
+    "combined_columns": 17,
+    "label_definition": "Context-conditioned local replacement feasibility against reference assignments, using room and required SameAttendees temporal conflicts."
+}

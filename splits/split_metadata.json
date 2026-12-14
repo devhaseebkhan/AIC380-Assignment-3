@@ -1,0 +1,31 @@
+{
+    "method": "GroupShuffleSplit with repeated candidate search",
+    "random_state": 42,
+    "search_iterations": 1000,
+    "grouping_key": "instance_id + class_id",
+    "actual_rows": {
+        "train": 17738,
+        "validation": 3954,
+        "test": 3749
+    },
+    "actual_groups": {
+        "train": 118,
+        "validation": 26,
+        "test": 26
+    },
+    "group_leakage": false,
+    "diagnostics": [
+        {
+            "instance_id": "lums-sum17",
+            "rows": 12873,
+            "groups": 20,
+            "split_score": 0.10977373849820304
+        },
+        {
+            "instance_id": "wbg-fal10",
+            "rows": 12568,
+            "groups": 150,
+            "split_score": 0.007556014760819255
+        }
+    ]
+}

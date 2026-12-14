@@ -1,0 +1,24 @@
+{
+    "samples": 25441,
+    "features": 13,
+    "target": "suitability_label",
+    "constant_features": [
+        "day_5",
+        "day_6"
+    ],
+    "feature_columns": [
+        "start_slot",
+        "duration",
+        "class_limit",
+        "room_capacity",
+        "time_penalty",
+        "room_penalty",
+        "day_0",
+        "day_1",
+        "day_2",
+        "day_3",
+        "day_4",
+        "day_5",
+        "day_6"
+    ]
+}

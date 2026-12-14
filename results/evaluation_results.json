@@ -1,0 +1,86 @@
+{
+    "Standard MLP": {
+        "accuracy": 0.9007735396105628,
+        "balanced_accuracy": 0.8999714749312805,
+        "unsuitable_precision": 0.8901590457256461,
+        "unsuitable_recall": 0.9222451081359423,
+        "unsuitable_f1": 0.9059180576631259,
+        "suitable_precision": 0.9130685089234312,
+        "suitable_recall": 0.8776978417266187,
+        "suitable_f1": 0.8950338600451467,
+        "roc_auc": 0.9410908886770011,
+        "confusion_matrix": [
+            [
+                1791,
+                151
+            ],
+            [
+                221,
+                1586
+            ]
+        ]
+    },
+    "Residual MLP": {
+        "accuracy": 0.9157108562283276,
+        "balanced_accuracy": 0.9160438265880997,
+        "unsuitable_precision": 0.9287974683544303,
+        "unsuitable_recall": 0.9067971163748713,
+        "unsuitable_f1": 0.9176654507556019,
+        "suitable_precision": 0.9023205612520238,
+        "suitable_recall": 0.9252905368013282,
+        "suitable_f1": 0.9136612021857924,
+        "roc_auc": 0.9603047024473426,
+        "confusion_matrix": [
+            [
+                1761,
+                181
+            ],
+            [
+                135,
+                1672
+            ]
+        ]
+    },
+    "1D-CNN": {
+        "accuracy": 0.8935716190984262,
+        "balanced_accuracy": 0.892442823052815,
+        "unsuitable_precision": 0.8772616136919316,
+        "unsuitable_recall": 0.9237899073120495,
+        "unsuitable_f1": 0.8999247554552295,
+        "suitable_precision": 0.9131455399061033,
+        "suitable_recall": 0.8610957387935805,
+        "suitable_f1": 0.8863571632013671,
+        "roc_auc": 0.9452479686218546,
+        "confusion_matrix": [
+            [
+                1794,
+                148
+            ],
+            [
+                251,
+                1556
+            ]
+        ]
+    },
+    "TabNet": {
+        "accuracy": 0.8981061616431049,
+        "balanced_accuracy": 0.8967043429345884,
+        "unsuitable_precision": 0.8760848601735777,
+        "unsuitable_recall": 0.935633367662204,
+        "unsuitable_f1": 0.9048804780876494,
+        "suitable_precision": 0.9253731343283582,
+        "suitable_recall": 0.8577753182069728,
+        "suitable_f1": 0.8902929350947731,
+        "roc_auc": 0.9550557763406641,
+        "confusion_matrix": [
+            [
+                1817,
+                125
+            ],
+            [
+                257,
+                1550
+            ]
+        ]
+    }
+}

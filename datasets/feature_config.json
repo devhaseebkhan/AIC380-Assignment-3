@@ -1,0 +1,34 @@
+{
+    "feature_columns": [
+        "start_slot",
+        "duration",
+        "class_limit",
+        "room_capacity",
+        "time_penalty",
+        "room_penalty",
+        "day_0",
+        "day_1",
+        "day_2",
+        "day_3",
+        "day_4",
+        "day_5",
+        "day_6"
+    ],
+    "target_column": "suitability_label",
+    "number_of_features": 13,
+    "input_dtype": "float32",
+    "target_dtype": "int64",
+    "excluded_columns": [
+        "instance_id",
+        "course_id",
+        "class_id",
+        "room_id",
+        "days_pattern",
+        "weeks_pattern",
+        "end_slot",
+        "room_conflict",
+        "attendance_conflict",
+        "has_conflict"
+    ],
+    "exclusion_reason": "Identifiers and constant/redundant fields are excluded. Conflict indicators are excluded because they directly contribute to target-label construction."
+}
